@@ -1,0 +1,162 @@
+/* ----------------------------------------------------------------
+     Variables
+---------------------------------------------------------------- */
+
+/**
+ * TABLE OF CONTENTS
+ *
+ * COLORS
+ * Brand colors...................These are the main brand colors. They will be used the most
+ * Neutral colors.................White and black, gray scale, secondary colors.
+ * Utility colors.................Other colors to represent states: info, warning, success, etc.
+ *
+ * TYPOGRAPHY
+ * Font families..................The fonts used in the design system.
+ * Font weights...................Font weights
+ * Sizes..........................Font sizing for body text, paragraphs, inputs
+ * Heading sizes..................Font sizing for page headings
+ *
+ * BREAKPOINTS
+ * Breakpoints....................Global responsive breakpoints definitions.
+ *
+ * SPACING
+ * Spacing........................Global fixed set of spacing variables
+ *
+ * SHADOW
+ * Shadows........................Global fixed set of shadows
+ */
+
+/* ----------------------------------------------------------------
+                              COLORS
+---------------------------------------------------------------- */
+// ============= Brand Colors =================
+$green: #5ece7b;
+$green-light: #9ee2b0;
+
+$dark: #1d1f22;
+$dark-light: #737680;
+
+// ============= Brand Colors =================
+$gray: #a3a5ad;
+$gray-light: #bebfc4;
+
+$white: #ffffff;
+$white-dark: #f1f2f3;
+
+$red: #d12727;
+$red-light: #f8ddef;
+
+$blue: #0468db;
+$blue-light: #b4d2f4;
+// ----------------- end of color ----------------
+
+// ============= Utility colors =================
+
+/* ----------------------------------------------------------------
+                             TYPOGRAPHY
+---------------------------------------------------------------- */
+
+// ============= Font families =================
+
+/**
+          1. playfair font. we will use this for headings mostly
+               https://fonts.google.com/specimen/Playflair+Dispay
+          1. The Railway font mostly used for body text
+               https://fonts.google.com/specimen/Railway
+**/
+$playfair: 'Playfair Display', serif; /* 1 */
+$railway: 'Railway', 'HelveticaNeue', 'Helvetica', sans-serif; /* 2 */
+
+// ============= Font weights =================
+$fw-light: 300;
+$fw-normal: 400;
+$fw-medium: 500;
+$fw-semibold: 600;
+$fw-bold: 700;
+$fw-extrabold: 800;
+$fw-black: 900;
+// ============= Sizes  =================
+
+$fs-xs: 0.75rem; // 12px
+$fs-sm: 0.875rem; // 14px
+$fs-base: 1rem; // 16px
+$fs-lg: 1.125; // 18px
+$fs-xl: 1.5rem; // 24px
+
+//---- map of sizes
+$fs: (
+  xs: 0.75rem,
+  sm: 0.875rem,
+  base: 1rem,
+  lg: 1.125,
+  xl: 1.5rem,
+);
+// ============= Heading sizes =================
+
+$h-1: 1.5rem; // 24px
+$h-2: 1.375rem; // 22px
+$h-3: 1.125rem; // 18px
+$h-4: 1rem; // 16px
+$h-5: 0.75rem; // 12px
+$h-6: 0.75rem; // 12px
+
+$h: (
+  1: 1.5rem,
+  2: 1.375rem,
+  3: 1.125rem,
+  4: 1rem,
+  5: 0.75rem,
+  6: 0.75rem,
+);
+
+//------------------ end of TYPOGRAPHY -----------
+
+/* ----------------------------------------------------------------
+                            BREAKPOINTS
+---------------------------------------------------------------- */
+$breakpoints: (
+  // 768px
+  md: 48rem,
+  // 1024px
+  lg: 64rem,
+  // 1280px
+  xl: 80rem
+);
+//------------------ end of BREAKPOINTS -----------
+
+/* ----------------------------------------------------------------
+                            SPACING
+---------------------------------------------------------------- */
+
+$spacing: (
+  none: 0,
+  // 4px
+  xxxs: 0.25rem,
+  // 8px
+  xxs: 0.5rem,
+  // 12px
+  xs: 0.75rem,
+  // 16px
+  sm: 1rem,
+  // 24px
+  md: 1.5rem,
+  // 32px
+  lg: 2rem,
+  // 48px
+  xl: 3rem,
+  // 72px
+  xxl: 4.5rem,
+  // 96px
+  xxxl: 6rem,
+) !default;
+//------------------ end of SPACING -----------
+
+/* ----------------------------------------------------------------
+                            SHADOW
+---------------------------------------------------------------- */
+
+$shadows: (
+  base: 0 4px 11px #ddd,
+);
+
+//------------------ end of SHADOW -----------
